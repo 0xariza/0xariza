@@ -39,7 +39,7 @@ A platform for live online language classes. I own the product architecture, bac
 - **Scalable domain model** — teachers, cohorts, enrollment, scheduling, and billing, built to grow from one school to a multi-teacher marketplace
 
 ### 💃 [ILK Dance Academy](https://ilkdance.ir) — academy management platform
-`Full-Stack Engineer` · `NestJS` `Prisma` `PostgreSQL` `React` `Tailwind`
+`Full-Stack Engineer` · `NestJS` `React` `Tailwind`
 
 Designed and built the whole platform as the sole engineer: enrollment, classes, instructors, tuition, and financial reports.
 - **Dynamic RBAC** — admins change who can access what at runtime, with no code changes or deploys
